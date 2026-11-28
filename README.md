@@ -40,13 +40,18 @@ Now average $p+L_i+C_j=n$ over $n\le X$ in the class $R\bmod M$. There are $O(\l
 
 The same argument applies to Hou and Zeng’s sum $p+F_i+C_j$ on $208641\bmod 312018$, with $\alpha=\log_{23}12$. Their published question asks for a representation for each $n>4$. This additional estimate describes its frequency. The Fibonacci progression was already published, and Rui-Jing Wang proved that there is also one progression avoiding both binary sums $p+F_i$ and $p+L_i$. Combined with classical Catalan divisibility, Wang’s result gives the zero lower limit for each of the two sums containing a Catalan number. Our explicit certificates give the displayed rates. [Fibonacci progression](https://doi.org/10.1080/00150517.2025.2475883) · [Wang’s joint progression](https://arxiv.org/abs/2506.12047) · [Hou and Zeng’s question](https://oeis.org/A154404)
 
+## How far into the Catalan sequence must we look?
+
+For every sufficiently large $X$, some integer in $[X/2,X]$ has no representation as an odd prime plus a positive Fibonacci number plus one of the Catalan numbers with index $t\le(\log\log X)^{3/2}$. A representation with a larger index remains possible. The proof combines an explicit progression, digit restrictions in two prime bases, and a theorem on gaps in prime sumsets. [Proof and connection to Erdős problem 32](hou_zeng.md) · [Integer certificate](hou_zeng_certificate.py)
+
 ## Reproduction
 
-Use Python 3.9 or later. Both scripts run offline with the standard library.
+Use Python 3.9 or later. All three scripts run offline with the standard library.
 
 ```sh
 python3 -IB fibonacci_pairs.py
 python3 -IB catalan_covers.py
+python3 -IB hou_zeng_certificate.py
 ```
 
 Research and publication by [Gh0stBlock](https://github.com/Gh0stBlock), with Codex-assisted computation and an independent Codex proof review. The calculation supplies finite certificates. The asymptotic conclusions also use the mathematical arguments above.
