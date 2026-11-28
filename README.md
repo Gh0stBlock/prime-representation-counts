@@ -46,6 +46,10 @@ For every sufficiently large $X$, some integer in $[X/2,X]$ has no representatio
 
 A stronger result gives arbitrarily long runs of integers in a fixed progression where every representation must also use an even Catalan number. Its index must stay more than $(\log\log X)^{1/5}$ away from every power of two, while satisfying the same lower bound above. The full existence question remains open. [Proof of the simultaneous restrictions](catalan-window/catalan-window.md) · [Independent standard-library verifier](catalan-window/audit.py)
 
+## A power of two and a prime
+
+Sun asked whether every integer $n>1$ can be split into $n=k+m$ so that $2^k+m$ is prime. We prove an unconditional lower density above **21.41385%**. In every fixed residue class, a positive proportion of integers even have at least $r$ different splits, for each fixed $r$. The existence question for every integer remains open. [Proofs and reproducible checks](sun-power-shift/README.md)
+
 ## Reproduction
 
 Use Python 3.9 or later. The four commands below run offline with the standard library.
